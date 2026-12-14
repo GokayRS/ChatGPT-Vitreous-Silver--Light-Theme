@@ -18,6 +18,11 @@ input,
 textarea {
     font-family: 'Plus Jakarta Sans', sans-serif !important;
 }
+    
+body, .fG6qEo6v>.A8ZvKVlK:has([data-thread-composer-backdrop] [data-composer-body]):after, [class*="--thread-composer-bottom-inset"]{
+    background: radial-gradient(circle at 85% 15%, rgba(255, 255, 255, 0.7) 0%, transparent 40%), linear-gradient(45deg, #cbd5e1 0%, #f8fafc 100%) !important;
+    background-attachment: fixed !important;
+}
 
 /* 2. Negritas (tanto estándar como con atributos nativos de ChatGPT) */
 strong,
